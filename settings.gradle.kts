@@ -25,7 +25,7 @@ dependencyResolutionManagement {
             library("caffeine", "com.github.ben-manes.caffeine:caffeine:3.3.1")
 
             library("ocular", "dev.chojo:ocular:2.4.1")
-            version("jackson", "3.3.0")
+            version("jackson", "3.3.1")
             library("jackson-yaml", "tools.jackson.dataformat", "jackson-dataformat-yaml").versionRef("jackson")
             bundle("config", listOf("ocular", "jackson-yaml"))
 
